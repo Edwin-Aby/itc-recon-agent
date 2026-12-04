@@ -1,0 +1,63 @@
+{
+  "ok": true,
+  "summary": {
+    "counts": {
+      "matched": 7,
+      "value_mismatch": 0,
+      "probable_match": 0,
+      "missing_in_2b": 0,
+      "missing_in_pr": 0,
+      "invalid_rows": 0,
+      "duplicates": 1
+    },
+    "itc_as_per_books": 73611.56,
+    "itc_as_per_2b": 73611.56,
+    "eligible_itc": 73611.56,
+    "itc_at_risk": 0
+  },
+  "invoices": [
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0102"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0109"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0114"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0124"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0129"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0135"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0146"
+    }
+  ],
+  "issues": [
+    {
+      "file": "purchase_register.csv",
+      "row": 6,
+      "kind": "DUPLICATE"
+    }
+  ],
+  "note": "Row 6 repeats row 3 and must be excluded so ITC is not counted twice."
+}

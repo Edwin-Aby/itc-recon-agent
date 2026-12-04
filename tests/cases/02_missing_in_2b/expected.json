@@ -1,0 +1,66 @@
+{
+  "ok": true,
+  "summary": {
+    "counts": {
+      "matched": 7,
+      "value_mismatch": 0,
+      "probable_match": 0,
+      "missing_in_2b": 2,
+      "missing_in_pr": 0,
+      "invalid_rows": 0,
+      "duplicates": 0
+    },
+    "itc_as_per_books": 105393.01,
+    "itc_as_per_2b": 79026.05,
+    "eligible_itc": 79026.05,
+    "itc_at_risk": 26366.96
+  },
+  "invoices": [
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0103"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0107"
+    },
+    {
+      "status": "MISSING_IN_2B",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0115"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0125"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0128"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0139"
+    },
+    {
+      "status": "MISSING_IN_2B",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0142"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0149"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0158"
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,47 @@
+{
+  "providers": [
+    {
+      "type": "truefoundry",
+      "name": "truefoundry",
+      "base_url": "${TRUEFOUNDRY_BASE_URL}",
+      "apiKeyEnv": "TRUEFOUNDRY_API_KEY",
+      "models": [
+        {
+          "model_id": "${TRUEFOUNDRY_MODEL_ID}",
+          "name": "main",
+          "properties": {
+            "context_length": 128000,
+            "max_output_tokens": 8192
+          }
+        }
+      ]
+    },
+    {
+      "type": "google-gemini",
+      "apiKeyEnv": "GEMINI_API_KEY",
+      "models": [
+        {
+          "model_id": "gemini-3.5-flash-lite",
+          "name": "gemini-3-5-flash-lite",
+          "properties": {
+            "context_length": 1048576,
+            "max_output_tokens": 65536
+          }
+        },
+        {
+          "model_id": "gemini-3.5-flash",
+          "name": "gemini-3-5-flash",
+          "properties": {
+            "context_length": 1048576,
+            "max_output_tokens": 65536
+          }
+        }
+      ]
+    }
+  ],
+  "order": [
+    "truefoundry/main",
+    "google-gemini/gemini-3-5-flash-lite",
+    "google-gemini/gemini-3-5-flash"
+  ]
+}

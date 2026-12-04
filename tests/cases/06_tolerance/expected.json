@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "summary": {
+    "counts": {
+      "matched": 4,
+      "value_mismatch": 1,
+      "probable_match": 0,
+      "missing_in_2b": 0,
+      "missing_in_pr": 0,
+      "invalid_rows": 0,
+      "duplicates": 0
+    },
+    "itc_as_per_books": 80523.74,
+    "itc_as_per_2b": 80523.74,
+    "eligible_itc": 80523.74,
+    "itc_at_risk": 0
+  },
+  "invoices": [
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0104"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0110"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0118"
+    },
+    {
+      "status": "VALUE_MISMATCH",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0122"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0131"
+    }
+  ],
+  "issues": []
+}

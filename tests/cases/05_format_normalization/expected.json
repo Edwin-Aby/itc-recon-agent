@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "summary": {
+    "counts": {
+      "matched": 6,
+      "value_mismatch": 0,
+      "probable_match": 0,
+      "missing_in_2b": 0,
+      "missing_in_pr": 0,
+      "invalid_rows": 0,
+      "duplicates": 0
+    },
+    "itc_as_per_books": 65628.71,
+    "itc_as_per_2b": 65628.71,
+    "eligible_itc": 65628.71,
+    "itc_at_risk": 0
+  },
+  "invoices": [
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0100"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0110"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0118"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0121"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0130"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0136"
+    }
+  ],
+  "issues": [],
+  "note": "Separators, case and spaces in invoice numbers and lowercase GSTIN are ignored."
+}

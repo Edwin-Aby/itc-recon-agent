@@ -1,0 +1,188 @@
+{
+  "ok": true,
+  "summary": {
+    "counts": {
+      "matched": 26,
+      "value_mismatch": 1,
+      "probable_match": 1,
+      "missing_in_2b": 2,
+      "missing_in_pr": 1,
+      "invalid_rows": 1,
+      "duplicates": 1
+    },
+    "itc_as_per_books": 569783.72,
+    "itc_as_per_2b": 516357.91,
+    "eligible_itc": 479913.87,
+    "itc_at_risk": 89869.85
+  },
+  "invoices": [
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0103"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0111"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0117"
+    },
+    {
+      "status": "MISSING_IN_2B",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0122"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0129"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0136"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0143"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0151"
+    },
+    {
+      "status": "VALUE_MISMATCH",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0158"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "INV/2026/0164"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0171"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0177"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0187"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0195"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0198"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0205"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0214"
+    },
+    {
+      "status": "MISSING_IN_2B",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0221"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0228"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0233"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "24AAFCP4444N1ZE",
+      "invoice_no": "INV/2026/0243"
+    },
+    {
+      "status": "PROBABLE_MATCH",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0248"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AABCM2222L1ZT",
+      "invoice_no": "INV/2026/0254"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0264"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0269"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0276"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AADCR6666Q1ZK",
+      "invoice_no": "INV/2026/0285"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "27AAACS1111K1Z5",
+      "invoice_no": "INV/2026/0291"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "33AAHCT7777R1Z0",
+      "invoice_no": "INV/2026/0298"
+    },
+    {
+      "status": "MATCHED",
+      "supplier_gstin": "07AAJCD5555P1Z2",
+      "invoice_no": "INV/2026/0305"
+    },
+    {
+      "status": "MISSING_IN_PR",
+      "supplier_gstin": "29AAGCK3333M1Z9",
+      "invoice_no": "EXT/2026/0102"
+    }
+  ],
+  "issues": [
+    {
+      "file": "purchase_register.csv",
+      "row": 15,
+      "kind": "DUPLICATE"
+    },
+    {
+      "file": "purchase_register.csv",
+      "row": 33,
+      "kind": "INVALID_ROW"
+    }
+  ],
+  "note": "Portal-style column names in the books, Indian digit grouping in GSTR-2B, plus missing, mismatched, probable, duplicate and invalid rows."
+}
