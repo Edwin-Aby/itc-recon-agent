@@ -34,7 +34,7 @@ function nextStep(body) {
   const sent = toolMsgs.some((t) => t.includes('"results"') || /denied/i.test(t));
   if (!sent && rec.exceptions.length) return call("send_vendor_notices", { run_id: rec.run_id });
   const posted = toolMsgs.some((t) => t.includes('"posted"') || t.includes("already posted"));
-  if (!posted && !/deny|denied|reject/i.test(last)) return call("post_itc_claim", { run_id: rec.run_id, amount: rec.summary.eligible_itc });
+  if (!posted && !/deny|denied|reject/i.test(last)) return call("post_itc_claim", { run_id: rec.run_id, amount: rec.summary.claim_amount });
   return { content: `Eligible ITC ${rec.summary.eligible_itc} [reconcile summary]. Exceptions: ${rec.exceptions.map((e) => `${e.invoice_no} [${e.books?.source ?? e.gstr2b?.source}]`).join(", ")}. Last tool result: ${last.slice(0, 120)}` };
 }
 

@@ -23,7 +23,10 @@ function safePath(p) {
 }
 
 const rel = (abs) => relative(ROOT, abs).split(sep).join("/");
-const json = (o) => JSON.stringify(o, null, 1);
+// Tool results show every amount already formatted in Indian style, so the model copies
+// it instead of reformatting a raw number. claim_amount stays a number for post_itc_claim.
+const MONEY = new Set(["taxable_value", "taxable", "cgst", "sgst", "igst", "tax", "itc", "amount", "eligible_itc", "itc_as_per_books", "itc_as_per_2b", "itc_at_risk"]);
+const json = (o) => JSON.stringify(o, (k, v) => (MONEY.has(k) && typeof v === "number" ? inr(v) : v), 1);
 
 function listInputs() {
   const found = [];
@@ -96,7 +99,7 @@ function doReconcile({ folder, purchase_register, gstr2b }) {
     ...base,
     status: "OK",
     tolerance_inr: TOLERANCE,
-    summary: r.summary,
+    summary: { ...r.summary, claim_amount: r.summary.eligible_itc },
     exceptions: exceptions(r),
     excluded_rows: r.issues,
     warnings: r.warnings,
@@ -219,8 +222,8 @@ function buildServer() {
   );
   reg(
     "post_itc_claim",
-    "Post a journal entry claiming the eligible ITC of a run into the books (mock ledger). Needs the user's approval. The amount must equal the eligible_itc from reconcile; any other amount is refused.",
-    { run_id: z.string(), amount: z.number().describe("Must equal summary.eligible_itc."), period: z.string().optional().describe("Return period, for example 2026-11.") },
+    "Post a journal entry claiming the eligible ITC of a run into the books (mock ledger). Needs the user's approval. The amount must equal summary.claim_amount from reconcile; any other amount is refused.",
+    { run_id: z.string(), amount: z.number().describe("Pass summary.claim_amount from reconcile, as a plain number."), period: z.string().optional().describe("Return period, for example 2026-11.") },
     { readOnly: false, destructive: true },
     postClaim,
   );

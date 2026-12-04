@@ -94,7 +94,7 @@ flowchart LR
 - `npm test`: the 13 cases in `tests/cases/` against the engine (currently 13/13).
 - `npm run eval`: the same 13 cases through TrueForge with the real agent. It checks the report figures, that the answer states the eligible ITC and cites rows, and that the claim is posted after approval and never on blocked input.
 
-Measured on 2026-12-05 with Gemini 3.5 Flash-Lite through TrueForge: **13/13 cases passed**, 177k tokens in total (about 13.6k per case), 215 s for all 13 (about 16.5 s per case), 1 to 5 tool calls per case. On a transient model error ("high demand"), the client waits and continues the same session, up to 4 times. When a retry happened, the token figure covers only the final turn.
+Measured on 2026-12-05 with Gemini 3.5 Flash-Lite through TrueForge: **13/13 cases passed**, 164k tokens in total (about 12.6k per case), 182 s for all 13 (about 14 s per case), 1 to 4 tool calls per case. The eval also fails any answer that writes an amount in Western grouping instead of Indian (₹1,17,066.02). On a transient model error ("high demand"), the client waits and continues the same session, up to 4 times. When a retry happened, the token figure covers only the final turn.
 - `scripts/smoke-mcp.mjs`: calls the MCP tools directly and checks the guards (wrong amount, double posting, path outside the project, wrong token).
 - `scripts/fake-model.mjs`: a scripted stand-in model, used only to test the TrueForge plumbing for free (`MODEL=fake/scripted`). It isn't part of the agent.
 

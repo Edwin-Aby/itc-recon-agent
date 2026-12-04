@@ -1,7 +1,8 @@
 // Turns a reconciliation result into text: the Markdown report and vendor notices.
 import { cite } from "./recon.mjs";
 
-export const inr = (n) => `₹${Number(n).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+// Indian digit grouping (₹1,17,066.02); the sign goes before the rupee symbol (-₹250.00).
+export const inr = (n) => `${Number(n) < 0 ? "-" : ""}₹${Math.abs(Number(n)).toLocaleString("en-IN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
 
 const ORDER = ["VALUE_MISMATCH", "MISSING_IN_2B", "PROBABLE_MATCH", "MISSING_IN_PR", "MATCHED"];
 const LABEL = {

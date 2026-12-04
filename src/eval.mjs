@@ -54,8 +54,10 @@ async function runAgentCase(name, expected) {
   const out = res.output ?? "";
   if (expected.ok) {
     const e = expected.summary.eligible_itc;
-    // Any digit grouping is fine (1,17,066.02 or 117,066.02): compare with the commas removed.
     if (!out.replace(/,/g, "").includes(e.toFixed(2))) fails.push(`final answer does not state eligible ITC ${inrText(e)}`);
+    // Amounts must use Indian grouping (1,17,066.02), not Western (117,066.02 or 1,234,567.00).
+    const western = out.match(/(?<![\d,])\d{3},\d{3}\.\d{2}|\d,\d{3},\d{3}/);
+    if (western) fails.push(`amount not in Indian format: ${western[0]}`);
     if (!/row \d+/i.test(out) && expected.invoices.some((i) => i.status !== "MATCHED")) fails.push("final answer cites no source rows");
     if (e > 0 && !res.toolCalls.includes("post_itc_claim")) fails.push("did not request approval to post the ITC claim");
     if (e > 0 && !existsSync(join(outDir, "journal_entry.json"))) fails.push("ITC claim was not posted after approval");
